@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style_2.css') }}">
+</head>
+
+<body>
+
+<div class="result-box">
+
+    <h1>Emotion Analysis Result</h1>
+
+    <div class="result">
+
+        <h2>Polarity</h2>
+        <p>{{ emotion }}</p>
+
+        <h2>Subjectivity</h2>
+        <p>{{ text }}</p>
+
+    </div>
+
+    <a href="/">
+        <button>Analyze Again</button>
+    </a>
+
+</div>
+
+</body>
+</html>
